@@ -1,0 +1,33 @@
+# Android SDK（非项目文件）
+android-sdk/
+
+# Node 依赖
+node_modules/
+
+# 构建输出
+dist/
+
+# Android 构建产物
+app/android/app/build/
+app/android/.gradle/
+app/android/build/
+app/android/capacitor-cordova-android-plugins/
+
+# 日志
+*.log
+
+# 安装包
+*.apk
+*.aab
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# 环境变量
+.env
+.env.local

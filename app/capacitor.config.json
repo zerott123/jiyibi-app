@@ -1,0 +1,8 @@
+{
+  "appId": "com.qimo.jiyibi",
+  "appName": "记一笔",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
